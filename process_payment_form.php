@@ -10,7 +10,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
     $live = "1"; // Set to "1" on prod
     $vid = "demo"; // Your vendor ID
-    $cbk = "https://f8a5-197-232-61-203.ngrok-free.app/Sentinel/recurring_test/payment_callback.php"; // Your callback URL
+    $cbk = "your_server_url/payment_callback.php"; // Your callback URL
     $p1 = "";
     $p2 = "";
     $p3 = "";
