@@ -12,8 +12,8 @@ try {
         echo "Subscription data found: " . json_encode($subscriptionData) . "\n";
 
         $token = $subscriptionData['token'];
-        $hashKey = 'demo'; // update to your API Key
-        $vid = 'demo'; // update to your vid
+        $hashKey = ''; // update to your API Key
+        $vid = ''; // update to your vid
 
         $fields = [
             'vid' => $vid,
